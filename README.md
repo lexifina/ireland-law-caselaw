@@ -3,7 +3,7 @@
 Judgments of the Irish courts as the Courts Service publishes them on <https://judgments.courts.ie>, one file per
 judgment and one commit per judgment, dated noon Europe/Dublin on the day the judgment was delivered.
 
-Private. Companion to [lexifina/ireland-law](https://github.com/lexifina/ireland-law) (legislation).
+Companion to [lexifina/ireland-law](https://github.com/lexifina/ireland-law) (legislation).
 
 ## Layout
 
